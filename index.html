@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h2>Not Today, Maybe Tomorrow</h2>
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="search search something......"
+      oninput="onSearchTodo()"
+    >
+    <div id="todoList"></div>
+    <div class="add-todo">
+      <input type="text" id="newTodoInput" placeholder="Add Task">
+      <button onclick="onAddTodo()">Add</button>
+    </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
